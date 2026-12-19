@@ -1,0 +1,6 @@
+{
+  "name": "JanSetu",
+  "description": "Hyper-localized public-good AI platform for India: discover welfare schemes, simplify official notices, draft RTI and grievance letters, and access civic helplines in 10 Indian languages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
